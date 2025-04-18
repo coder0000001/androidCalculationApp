@@ -34,3 +34,13 @@ export async function checkForUpdates(): Promise<UpdateInfo | null> {
   });
 }
 
+export async function checkUpdates(): Promise<boolean> {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      const today = new Date();
+      const isEvenDay = today.getDate() % 2 === 0;
+      resolve(isEvenDay);
+    }, 500);
+  });
+}
+
